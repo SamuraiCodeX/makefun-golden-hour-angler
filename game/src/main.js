@@ -6,9 +6,9 @@
 import { CANVAS_WIDTH, CANVAS_HEIGHT, DAY_SECONDS, CATCHES_PER_DAY } from './config.js';
 import { makeRandom } from './random.js';
 import { startCast, lockCast, updateWaiting, updateBite, updateCasting, updateFight, strike, endDay, startDay } from './fishing.js';
-import { drawFrame, zoneAt, BUTTONS, GEAR_BAR } from './render.js';
-import { buyItem, shopItems, shopRowRect } from './shop.js';
-import { drawButton, pointInRect } from './log.js';
+import { drawFrame, zoneAt } from './render.js';
+import { buyItem, shopItems } from './shop.js';
+import { pointInRect } from './log.js';
 import { buildShotState, baseState } from './shots.js';
 import { sfx, setMuted, isMuted } from './audio.js';
 

@@ -306,7 +306,7 @@ function drawGearBar(ctx, state) {
 // ---- meters and callouts -----------------------------------------------------
 
 function drawCastMeter(ctx, state) {
-  const r = { x: 440, y: 668, w: 400, h: 22 };
+  const r = { x: 440, y: 640, w: 400, h: 22 };
   ctx.save();
   ctx.fillStyle = 'rgba(10, 18, 30, 0.8)';
   ctx.fillRect(r.x - 12, r.y - 30, r.w + 24, 62);

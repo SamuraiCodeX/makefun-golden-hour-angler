@@ -146,7 +146,7 @@ export function shotFight(seed = 7) {
 }
 
 // Shot 4 — the day is done. The summary lists every catch, the day's worth
-// is big, and the tackle shop is open beside it with rods to buy.
+// is big, and the best catch is drawn large above the log.
 export function shotDaylog(seed = 7) {
   const state = baseState(seed);
   state.phase = 'dayend';

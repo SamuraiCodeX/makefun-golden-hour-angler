@@ -48,6 +48,7 @@ export function startCast(state) {
 export function lockCast(state) {
   const rod = rodById(state.rod);
   state.castLocked = true;
+  state.bobberDip = 0; // a past bite must not leave the new bobber plunged
   const power = 0.35 + state.castPower * 0.65;
   state.castDistance = Math.round((26 + power * 34) * rod.cast);
   const spot = spotById(state.spot);
